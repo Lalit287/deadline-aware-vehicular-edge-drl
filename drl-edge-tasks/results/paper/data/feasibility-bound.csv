@@ -1,0 +1,5 @@
+split,tasks,feasible_greedy_pct,feasible_exact_pct,tasks_where_labels_differ,tasks_where_greedy_time_is_not_optimal
+train,350,78.57142857142857,78.57142857142857,0,74
+validation,75,74.66666666666667,74.66666666666667,0,21
+test,75,84.0,84.0,0,14
+all,500,78.8,78.8,0,109

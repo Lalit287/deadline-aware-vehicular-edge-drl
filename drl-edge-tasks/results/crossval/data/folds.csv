@@ -1,0 +1,6 @@
+fold,train_tasks,validation_tasks,test_tasks,test_feasible_pct
+0,325,75,100,80.0
+1,325,75,100,82.0
+2,325,75,100,73.0
+3,325,75,100,75.0
+4,325,75,100,84.0

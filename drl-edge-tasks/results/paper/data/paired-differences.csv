@@ -1,0 +1,541 @@
+experiment,policy,versus,arrival_rate_per_s,metric,mean_difference,ci_low,ci_high,episodes
+main,DQN (same features),"DQN, one output per server",10,success_pct,-0.027727068280582044,-0.18586050480806887,0.10535610271160965,10
+main,DQN (same features),Dataset assignment,10,success_pct,57.11121179873591,56.56200801814609,57.71462290434004,10
+main,DQN (same features),Deadline best-fit,10,success_pct,2.428101190065429,2.145263050943784,2.6941663887864777,10
+main,DQN (same features),Double DQN (ours),10,success_pct,0.009618287544756753,-0.07220763152115782,0.08995425211614098,10
+main,DQN (same features),Earliest finish,10,success_pct,1.348014254239196,1.1081521733274753,1.6137608927640978,10
+main,DQN (same features),Earliest finish + triage,10,success_pct,1.3508727119869035,1.1341116604112094,1.578623861775693,10
+main,DQN (same features),Fastest CPU,10,success_pct,2.3170903761007837,1.9158161079581737,2.807682246445554,10
+main,DQN (same features),Least loaded,10,success_pct,17.801487944129374,16.64725094466527,18.8540132277068,10
+main,DQN (same features),Nearest server,10,success_pct,61.33628062125051,60.16344738367398,62.509371222458746,10
+main,DQN (same features),PPO (same features),10,success_pct,0.423051770298909,0.2880304201854883,0.5662034835011286,10
+main,DQN (same features),Random,10,success_pct,56.06397269796129,55.135007449239055,56.93027989683363,10
+main,DQN (same features),w/o deadline features,10,success_pct,16.190320154799696,15.552413030360373,16.774377540594813,10
+main,DQN (same features),w/o finish-time estimates,10,success_pct,0.28712677207956716,0.08777225819698231,0.5292036632627907,10
+main,DQN (same features),w/o load features,10,success_pct,0.07744042775338045,0.04232140388967441,0.11123816356534004,10
+main,"DQN, one output per server",DQN (same features),10,success_pct,0.027727068280582044,-0.10535610271160965,0.18586050480806898,10
+main,"DQN, one output per server",Dataset assignment,10,success_pct,57.138938867016485,56.570194102274414,57.76350866705007,10
+main,"DQN, one output per server",Deadline best-fit,10,success_pct,2.455828258346011,2.1128523278745046,2.7758588276861365,10
+main,"DQN, one output per server",Double DQN (ours),10,success_pct,0.0373453558253388,-0.13548559473700086,0.24560332030933352,10
+main,"DQN, one output per server",Earliest finish,10,success_pct,1.375741322519778,1.0687006834585389,1.7005532529479686,10
+main,"DQN, one output per server",Earliest finish + triage,10,success_pct,1.3785997802674856,1.0828326807141009,1.6771677499669586,10
+main,"DQN, one output per server",Fastest CPU,10,success_pct,2.3448174443813654,1.9217321468545545,2.810485191732252,10
+main,"DQN, one output per server",Least loaded,10,success_pct,17.829215012409954,16.66172229465526,18.887953349129617,10
+main,"DQN, one output per server",Nearest server,10,success_pct,61.36400768953109,60.24737534905219,62.53190272149387,10
+main,"DQN, one output per server",PPO (same features),10,success_pct,0.450778838579491,0.24490268744678953,0.7155278790081577,10
+main,"DQN, one output per server",Random,10,success_pct,56.09169976624187,55.254644590353024,56.91794745655467,10
+main,"DQN, one output per server",w/o deadline features,10,success_pct,16.218047223080283,15.558484425562062,16.825830127502023,10
+main,"DQN, one output per server",w/o finish-time estimates,10,success_pct,0.3148538403601492,0.1163371111426286,0.5536747259693556,10
+main,"DQN, one output per server",w/o load features,10,success_pct,0.1051674960339625,-0.021563719826423505,0.25842390584368835,10
+main,Double DQN (ours),DQN (same features),10,success_pct,-0.009618287544756753,-0.08995425211614098,0.07220763152115782,10
+main,Double DQN (ours),"DQN, one output per server",10,success_pct,-0.0373453558253388,-0.24560332030933346,0.13548559473700097,10
+main,Double DQN (ours),Dataset assignment,10,success_pct,57.10159351119114,56.52990045723661,57.752464264078846,10
+main,Double DQN (ours),Deadline best-fit,10,success_pct,2.4184829025206724,2.0739231089386077,2.7450351326183116,10
+main,Double DQN (ours),Earliest finish,10,success_pct,1.3383959666944392,1.1087344121563396,1.587383138811836,10
+main,Double DQN (ours),Earliest finish + triage,10,success_pct,1.341254424442147,1.1238669681652025,1.575100209792915,10
+main,Double DQN (ours),Fastest CPU,10,success_pct,2.3074720885560267,1.8912781630820852,2.7961869792962095,10
+main,Double DQN (ours),Least loaded,10,success_pct,17.791869656584616,16.66222119496257,18.810712364546806,10
+main,Double DQN (ours),Nearest server,10,success_pct,61.326662333705755,60.13636699433957,62.50527267229083,10
+main,Double DQN (ours),PPO (same features),10,success_pct,0.41343348275415226,0.3422157262975898,0.49125895750807863,10
+main,Double DQN (ours),Random,10,success_pct,56.05435441041652,55.07300668826359,56.95134535285393,10
+main,Double DQN (ours),w/o deadline features,10,success_pct,16.180701867254935,15.515017753170962,16.794162121783263,10
+main,Double DQN (ours),w/o finish-time estimates,10,success_pct,0.2775084845348104,0.04737975212792528,0.5139520865229408,10
+main,Double DQN (ours),w/o load features,10,success_pct,0.06782214020862369,-0.031799829477573587,0.17542941362217526,10
+main,PPO (same features),DQN (same features),10,success_pct,-0.423051770298909,-0.5662034835011285,-0.28803042018548825,10
+main,PPO (same features),"DQN, one output per server",10,success_pct,-0.450778838579491,-0.7155278790081577,-0.24490268744678945,10
+main,PPO (same features),Dataset assignment,10,success_pct,56.688160028437,56.072187382959335,57.38683191408987,10
+main,PPO (same features),Deadline best-fit,10,success_pct,2.0050494197665203,1.6217868065108123,2.3795929525573354,10
+main,PPO (same features),Double DQN (ours),10,success_pct,-0.41343348275415226,-0.4912589575080786,-0.34221572629758973,10
+main,PPO (same features),Earliest finish,10,success_pct,0.924962483940287,0.6901075387319554,1.193045957047821,10
+main,PPO (same features),Earliest finish + triage,10,success_pct,0.9278209416879946,0.6925904065652454,1.1808856825780871,10
+main,PPO (same features),Fastest CPU,10,success_pct,1.8940386058018746,1.4609659952953278,2.3984902757328603,10
+main,PPO (same features),Least loaded,10,success_pct,17.378436173830462,16.245887822591722,18.37621018218907,10
+main,PPO (same features),Nearest server,10,success_pct,60.9132288509516,59.66613824130843,62.161561129065106,10
+main,PPO (same features),Random,10,success_pct,55.64092092766238,54.589083674223666,56.60216465502804,10
+main,PPO (same features),w/o deadline features,10,success_pct,15.767268384500786,15.089883384289475,16.418998744837243,10
+main,PPO (same features),w/o finish-time estimates,10,success_pct,-0.13592499821934184,-0.4020131146271497,0.09095795211046213,10
+main,PPO (same features),w/o load features,10,success_pct,-0.34561134254552855,-0.5024749030971355,-0.19345674015011707,10
+main,w/o deadline features,DQN (same features),10,success_pct,-16.190320154799696,-16.774377540594813,-15.552413030360373,10
+main,w/o deadline features,"DQN, one output per server",10,success_pct,-16.218047223080283,-16.825830127502023,-15.558484425562062,10
+main,w/o deadline features,Dataset assignment,10,success_pct,40.92089164393621,40.12145515144941,41.76329792348779,10
+main,w/o deadline features,Deadline best-fit,10,success_pct,-13.762218964734265,-14.46027353185689,-13.043563030453221,10
+main,w/o deadline features,Double DQN (ours),10,success_pct,-16.180701867254935,-16.794162121783263,-15.515017753170962,10
+main,w/o deadline features,Earliest finish,10,success_pct,-14.842305900560499,-15.432393407287169,-14.245325899622813,10
+main,w/o deadline features,Earliest finish + triage,10,success_pct,-14.839447442812789,-15.450780004835755,-14.223470152519738,10
+main,w/o deadline features,Fastest CPU,10,success_pct,-13.873229778698914,-14.591584335794707,-13.168208735048207,10
+main,w/o deadline features,Least loaded,10,success_pct,1.6111677893296765,0.5854191746022332,2.5931874301147153,10
+main,w/o deadline features,Nearest server,10,success_pct,45.14596046645082,43.73024050091496,46.600904927913405,10
+main,w/o deadline features,PPO (same features),10,success_pct,-15.767268384500786,-16.418998744837243,-15.089883384289475,10
+main,w/o deadline features,Random,10,success_pct,39.8736525431616,38.88116022999179,40.807021988846046,10
+main,w/o deadline features,w/o finish-time estimates,10,success_pct,-15.903193382720128,-16.44748399707442,-15.296828191657895,10
+main,w/o deadline features,w/o load features,10,success_pct,-16.112879727046312,-16.720433095251742,-15.462844438023208,10
+main,w/o finish-time estimates,DQN (same features),10,success_pct,-0.28712677207956716,-0.5292036632627906,-0.08777225819698226,10
+main,w/o finish-time estimates,"DQN, one output per server",10,success_pct,-0.3148538403601492,-0.5536747259693555,-0.11633711114262851,10
+main,w/o finish-time estimates,Dataset assignment,10,success_pct,56.82408502665635,56.22788505924641,57.50466151224619,10
+main,w/o finish-time estimates,Deadline best-fit,10,success_pct,2.140974417985862,1.6440963826385577,2.5635933742709724,10
+main,w/o finish-time estimates,Double DQN (ours),10,success_pct,-0.2775084845348104,-0.5139520865229407,-0.047379752127925265,10
+main,w/o finish-time estimates,Earliest finish,10,success_pct,1.0608874821596288,0.8076725248008724,1.3536531912772358,10
+main,w/o finish-time estimates,Earliest finish + triage,10,success_pct,1.0637459399073363,0.7928639436616896,1.3610504379714838,10
+main,w/o finish-time estimates,Fastest CPU,10,success_pct,2.0299636040212166,1.6449339007499917,2.4935251008353414,10
+main,w/o finish-time estimates,Least loaded,10,success_pct,17.514361172049803,16.36625595467393,18.52556122229015,10
+main,w/o finish-time estimates,Nearest server,10,success_pct,61.04915384917094,59.80106739152936,62.30950200253723,10
+main,w/o finish-time estimates,PPO (same features),10,success_pct,0.13592499821934184,-0.09095795211046208,0.40201311462714984,10
+main,w/o finish-time estimates,Random,10,success_pct,55.776845925881716,54.81492997671336,56.70988503154292,10
+main,w/o finish-time estimates,w/o deadline features,10,success_pct,15.903193382720128,15.296828191657896,16.44748399707442,10
+main,w/o finish-time estimates,w/o load features,10,success_pct,-0.2096863443261867,-0.47385939553612805,0.0036484859844324803,10
+main,w/o load features,DQN (same features),10,success_pct,-0.07744042775338045,-0.11123816356534004,-0.0423214038896744,10
+main,w/o load features,"DQN, one output per server",10,success_pct,-0.1051674960339625,-0.2584239058436883,0.021563719826423612,10
+main,w/o load features,Dataset assignment,10,success_pct,57.033771370982514,56.47484145854929,57.632434830529206,10
+main,w/o load features,Deadline best-fit,10,success_pct,2.3506607623120486,2.085014851244581,2.602504420814799,10
+main,w/o load features,Double DQN (ours),10,success_pct,-0.06782214020862369,-0.17542941362217526,0.03179982947757367,10
+main,w/o load features,Earliest finish,10,success_pct,1.2705738264858155,1.0172656932346826,1.5585090653303164,10
+main,w/o load features,Earliest finish + triage,10,success_pct,1.273432284233523,1.0426095345580317,1.5108630583937228,10
+main,w/o load features,Fastest CPU,10,success_pct,2.2396499483474033,1.8274849421746968,2.7383798149619243,10
+main,w/o load features,Least loaded,10,success_pct,17.72404751637599,16.544828350702627,18.789073603930337,10
+main,w/o load features,Nearest server,10,success_pct,61.25884019349714,60.10341033691567,62.43733541712318,10
+main,w/o load features,PPO (same features),10,success_pct,0.34561134254552855,0.1934567401501171,0.5024749030971356,10
+main,w/o load features,Random,10,success_pct,55.98653227020791,55.05896806640095,56.84593958438463,10
+main,w/o load features,w/o deadline features,10,success_pct,16.112879727046312,15.46284443802321,16.720433095251742,10
+main,w/o load features,w/o finish-time estimates,10,success_pct,0.2096863443261867,-0.0036484859844324135,0.4738593955361282,10
+main,DQN (same features),"DQN, one output per server",25,success_pct,-0.08941992938218277,-0.18093168347070687,-0.00332412929605641,10
+main,DQN (same features),Dataset assignment,25,success_pct,55.57440065660044,55.00827404613981,56.07010680966845,10
+main,DQN (same features),Deadline best-fit,25,success_pct,5.398772721057132,4.993539579914965,5.810993039766231,10
+main,DQN (same features),Double DQN (ours),25,success_pct,0.16080736902232787,0.05422667394847608,0.27637857676938155,10
+main,DQN (same features),Earliest finish,25,success_pct,4.435618363334259,4.084238895670747,4.728837886956416,10
+main,DQN (same features),Earliest finish + triage,25,success_pct,4.538311601985744,4.278815550196494,4.756760227474668,10
+main,DQN (same features),Fastest CPU,25,success_pct,13.232589376952282,12.493900813919014,13.844807670885448,10
+main,DQN (same features),Least loaded,25,success_pct,24.193244169381266,23.70256774336196,24.644070179261643,10
+main,DQN (same features),Nearest server,25,success_pct,70.34598854954898,69.83884775474111,70.83901626242907,10
+main,DQN (same features),PPO (same features),25,success_pct,1.959645746431113,1.710061703678372,2.2090817893226955,10
+main,DQN (same features),Random,25,success_pct,55.00636329111992,54.664955309456296,55.366585328937994,10
+main,DQN (same features),w/o deadline features,25,success_pct,15.147349659576388,14.822325918642376,15.564190672437613,10
+main,DQN (same features),w/o finish-time estimates,25,success_pct,0.8664139804655591,0.7275644524904356,1.0127006897233695,10
+main,DQN (same features),w/o load features,25,success_pct,0.15150627045864412,0.0252088653662711,0.2747567176448894,10
+main,"DQN, one output per server",DQN (same features),25,success_pct,0.08941992938218277,0.00332412929605642,0.1809316834707069,10
+main,"DQN, one output per server",Dataset assignment,25,success_pct,55.66382058598263,55.04417614766585,56.22358511623472,10
+main,"DQN, one output per server",Deadline best-fit,25,success_pct,5.488192650439315,5.06338971646217,5.906463318213104,10
+main,"DQN, one output per server",Double DQN (ours),25,success_pct,0.25022729840451063,0.11607066278507543,0.3701169725510587,10
+main,"DQN, one output per server",Earliest finish,25,success_pct,4.5250382927164425,4.1751421905055714,4.829590667528907,10
+main,"DQN, one output per server",Earliest finish + triage,25,success_pct,4.627731531367926,4.372989334667948,4.84061433708487,10
+main,"DQN, one output per server",Fastest CPU,25,success_pct,13.322009306334465,12.613129989400633,13.92918228119056,10
+main,"DQN, one output per server",Least loaded,25,success_pct,24.28266409876345,23.838739967996048,24.70927854039256,10
+main,"DQN, one output per server",Nearest server,25,success_pct,70.43540847893117,69.96616340855523,70.89214693082148,10
+main,"DQN, one output per server",PPO (same features),25,success_pct,2.0490656758132957,1.8317408932802253,2.274580852934718,10
+main,"DQN, one output per server",Random,25,success_pct,55.095783220502106,54.73440762186224,55.4560410455721,10
+main,"DQN, one output per server",w/o deadline features,25,success_pct,15.236769588958571,14.882686949112086,15.655115461552596,10
+main,"DQN, one output per server",w/o finish-time estimates,25,success_pct,0.9558339098477419,0.8005583019581375,1.1119386056226312,10
+main,"DQN, one output per server",w/o load features,25,success_pct,0.2409261998408269,0.12792136247036,0.3439629871233335,10
+main,Double DQN (ours),DQN (same features),25,success_pct,-0.16080736902232787,-0.2763785767693815,-0.05422667394847608,10
+main,Double DQN (ours),"DQN, one output per server",25,success_pct,-0.25022729840451063,-0.3701169725510586,-0.11607066278507538,10
+main,Double DQN (ours),Dataset assignment,25,success_pct,55.41359328757811,54.80669996597754,55.96950552740807,10
+main,Double DQN (ours),Deadline best-fit,25,success_pct,5.237965352034804,4.793611777215015,5.653153106134524,10
+main,Double DQN (ours),Earliest finish,25,success_pct,4.274810994311932,3.956160866596202,4.529719888896846,10
+main,Double DQN (ours),Earliest finish + triage,25,success_pct,4.377504232963416,4.149395572112911,4.56928427255686,10
+main,Double DQN (ours),Fastest CPU,25,success_pct,13.071782007929954,12.294390258521238,13.728756706403205,10
+main,Double DQN (ours),Least loaded,25,success_pct,24.032436800358944,23.586815530474006,24.46143728050659,10
+main,Double DQN (ours),Nearest server,25,success_pct,70.18518118052665,69.66308191410691,70.66970764351598,10
+main,Double DQN (ours),PPO (same features),25,success_pct,1.798838377408785,1.5694944713448848,2.0331946908030014,10
+main,Double DQN (ours),Random,25,success_pct,54.845555922097596,54.53493608557798,55.174260634532374,10
+main,Double DQN (ours),w/o deadline features,25,success_pct,14.986542290554064,14.597420765587787,15.429264027462809,10
+main,Double DQN (ours),w/o finish-time estimates,25,success_pct,0.7056066114432312,0.5925077274440429,0.8300718927181424,10
+main,Double DQN (ours),w/o load features,25,success_pct,-0.009301098563683751,-0.13385681420621626,0.11143606242206099,10
+main,PPO (same features),DQN (same features),25,success_pct,-1.959645746431113,-2.2090817893226955,-1.710061703678372,10
+main,PPO (same features),"DQN, one output per server",25,success_pct,-2.0490656758132957,-2.274580852934718,-1.8317408932802253,10
+main,PPO (same features),Dataset assignment,25,success_pct,53.614754910169324,52.91029747932963,54.29262927276119,10
+main,PPO (same features),Deadline best-fit,25,success_pct,3.4391269746260194,2.8670224482135502,3.950116258773117,10
+main,PPO (same features),Double DQN (ours),25,success_pct,-1.798838377408785,-2.0331946908030014,-1.5694944713448848,10
+main,PPO (same features),Earliest finish,25,success_pct,2.475972616903147,2.1922797911967993,2.787719992581527,10
+main,PPO (same features),Earliest finish + triage,25,success_pct,2.578665855554631,2.3266612976061443,2.8394806265859924,10
+main,PPO (same features),Fastest CPU,25,success_pct,11.27294363052117,10.544205867541937,11.9347156584857,10
+main,PPO (same features),Least loaded,25,success_pct,22.23359842295016,21.674144266346996,22.78210120323576,10
+main,PPO (same features),Nearest server,25,success_pct,68.38634280311786,67.86295164839628,68.90014182003928,10
+main,PPO (same features),Random,25,success_pct,53.0467175446888,52.61591620623051,53.48528027744666,10
+main,PPO (same features),w/o deadline features,25,success_pct,13.187703913145276,12.668742156618858,13.717061402882731,10
+main,PPO (same features),w/o finish-time estimates,25,success_pct,-1.093231765965554,-1.3456288355414767,-0.8403142307890665,10
+main,PPO (same features),w/o load features,25,success_pct,-1.8081394759724687,-2.0640318000902766,-1.5471497806394436,10
+main,w/o deadline features,DQN (same features),25,success_pct,-15.147349659576388,-15.564190672437613,-14.822325918642376,10
+main,w/o deadline features,"DQN, one output per server",25,success_pct,-15.236769588958571,-15.655115461552594,-14.882686949112086,10
+main,w/o deadline features,Dataset assignment,25,success_pct,40.42705099702405,39.77764403393121,41.02785755568713,10
+main,w/o deadline features,Deadline best-fit,25,success_pct,-9.748576938519259,-10.244105860819785,-9.273677672721936,10
+main,w/o deadline features,Double DQN (ours),25,success_pct,-14.986542290554064,-15.429264027462809,-14.597420765587787,10
+main,w/o deadline features,Earliest finish,25,success_pct,-10.711731296242132,-11.23119766492714,-10.231828805959706,10
+main,w/o deadline features,Earliest finish + triage,25,success_pct,-10.609038057590647,-11.068850852915212,-10.176526051481407,10
+main,w/o deadline features,Fastest CPU,25,success_pct,-1.9147602826241084,-2.7927236417681254,-1.1747187016057996,10
+main,w/o deadline features,Least loaded,25,success_pct,9.045894509804878,8.452423637745829,9.58263895536002,10
+main,w/o deadline features,Nearest server,25,success_pct,55.1986388899726,54.62118125836847,55.74102075353128,10
+main,w/o deadline features,PPO (same features),25,success_pct,-13.187703913145276,-13.717061402882731,-12.668742156618858,10
+main,w/o deadline features,Random,25,success_pct,39.85901363154353,39.35621342528675,40.328208609215324,10
+main,w/o deadline features,w/o finish-time estimates,25,success_pct,-14.280935679110831,-14.666255297696615,-13.919676301658683,10
+main,w/o deadline features,w/o load features,25,success_pct,-14.995843389117747,-15.376560322906219,-14.672467920815793,10
+main,w/o finish-time estimates,DQN (same features),25,success_pct,-0.8664139804655591,-1.0127006897233692,-0.7275644524904356,10
+main,w/o finish-time estimates,"DQN, one output per server",25,success_pct,-0.9558339098477419,-1.111938605622631,-0.8005583019581375,10
+main,w/o finish-time estimates,Dataset assignment,25,success_pct,54.70798667613487,54.097393764413944,55.274426462116544,10
+main,w/o finish-time estimates,Deadline best-fit,25,success_pct,4.532358740591573,4.118253517181331,4.955177760957605,10
+main,w/o finish-time estimates,Double DQN (ours),25,success_pct,-0.7056066114432312,-0.8300718927181424,-0.5925077274440428,10
+main,w/o finish-time estimates,Earliest finish,25,success_pct,3.5692043828687003,3.280810058564692,3.779894495693639,10
+main,w/o finish-time estimates,Earliest finish + triage,25,success_pct,3.671897621520185,3.467869718200761,3.8459524728187544,10
+main,w/o finish-time estimates,Fastest CPU,25,success_pct,12.366175396486723,11.66656713547413,12.986240137985673,10
+main,w/o finish-time estimates,Least loaded,25,success_pct,23.326830188915714,22.88824267538393,23.75093041775355,10
+main,w/o finish-time estimates,Nearest server,25,success_pct,69.47957456908343,69.01473400185814,69.96659491774048,10
+main,w/o finish-time estimates,PPO (same features),25,success_pct,1.093231765965554,0.8403142307890666,1.3456288355414767,10
+main,w/o finish-time estimates,Random,25,success_pct,54.139949310654366,53.763367736412,54.53112792113991,10
+main,w/o finish-time estimates,w/o deadline features,25,success_pct,14.280935679110831,13.919676301658683,14.666255297696615,10
+main,w/o finish-time estimates,w/o load features,25,success_pct,-0.714907710006915,-0.8892104167587623,-0.5369210718220575,10
+main,w/o load features,DQN (same features),25,success_pct,-0.15150627045864412,-0.2747567176448894,-0.025208865366271083,10
+main,w/o load features,"DQN, one output per server",25,success_pct,-0.2409261998408269,-0.3439629871233335,-0.12792136247035998,10
+main,w/o load features,Dataset assignment,25,success_pct,55.4228943861418,54.78128122012924,56.0120502850784,10
+main,w/o load features,Deadline best-fit,25,success_pct,5.247266450598488,4.7941136800026385,5.687099495896146,10
+main,w/o load features,Double DQN (ours),25,success_pct,0.009301098563683751,-0.11143606242206097,0.13385681420621634,10
+main,w/o load features,Earliest finish,25,success_pct,4.284112092875615,3.90132772897941,4.600744172366161,10
+main,w/o load features,Earliest finish + triage,25,success_pct,4.3868053315271,4.098095150957179,4.6324542489079565,10
+main,w/o load features,Fastest CPU,25,success_pct,13.08108310649364,12.29978656110645,13.728008204313065,10
+main,w/o load features,Least loaded,25,success_pct,24.041737898922623,23.602803043101137,24.47216755638518,10
+main,w/o load features,Nearest server,25,success_pct,70.19448227909034,69.71663080855163,70.62263477139885,10
+main,w/o load features,PPO (same features),25,success_pct,1.8081394759724687,1.5471497806394439,2.0640318000902766,10
+main,w/o load features,Random,25,success_pct,54.85485702066128,54.56917285623146,55.13650600914632,10
+main,w/o load features,w/o deadline features,25,success_pct,14.995843389117747,14.672467920815793,15.376560322906219,10
+main,w/o load features,w/o finish-time estimates,25,success_pct,0.714907710006915,0.5369210718220575,0.8892104167587623,10
+main,DQN (same features),"DQN, one output per server",50,success_pct,0.7583124234182378,0.6218110927407899,0.9051010329416627,10
+main,DQN (same features),Dataset assignment,50,success_pct,51.619372278545974,51.03977156092443,52.07214624230834,10
+main,DQN (same features),Deadline best-fit,50,success_pct,8.017999004749694,7.741831610982804,8.302111424062725,10
+main,DQN (same features),Double DQN (ours),50,success_pct,0.44017946513570505,0.3346297858543355,0.5402235628158781,10
+main,DQN (same features),Earliest finish,50,success_pct,7.315878439917145,7.1093948049880344,7.524016602161786,10
+main,DQN (same features),Earliest finish + triage,50,success_pct,7.356986506509277,7.146037248584839,7.5865148796930635,10
+main,DQN (same features),Fastest CPU,50,success_pct,38.31514682411972,38.04453642232732,38.55837290020704,10
+main,DQN (same features),Least loaded,50,success_pct,30.41115615063037,30.06372086652645,30.76894446097522,10
+main,DQN (same features),Nearest server,50,success_pct,68.79636187485116,68.35574834826419,69.20579756261336,10
+main,DQN (same features),PPO (same features),50,success_pct,3.3963824944957253,3.2730228924133526,3.513868661031405,10
+main,DQN (same features),Random,50,success_pct,53.14813753260726,52.61456607774769,53.677896485600336,10
+main,DQN (same features),w/o deadline features,50,success_pct,14.242837645280426,14.036406475087299,14.436892234606198,10
+main,DQN (same features),w/o finish-time estimates,50,success_pct,1.9804579625887002,1.7978175738302205,2.1439504492585786,10
+main,DQN (same features),w/o load features,50,success_pct,0.7691385388208616,0.6473318283901326,0.8784784863811423,10
+main,"DQN, one output per server",DQN (same features),50,success_pct,-0.7583124234182378,-0.9051010329416627,-0.6218110927407898,10
+main,"DQN, one output per server",Dataset assignment,50,success_pct,50.861059855127735,50.3188710451538,51.34830503557034,10
+main,"DQN, one output per server",Deadline best-fit,50,success_pct,7.259686581331455,6.9124066741830195,7.606806976392941,10
+main,"DQN, one output per server",Double DQN (ours),50,success_pct,-0.31813295828253274,-0.4371908646033591,-0.19292395127657577,10
+main,"DQN, one output per server",Earliest finish,50,success_pct,6.557566016498908,6.355925996618475,6.77884386933755,10
+main,"DQN, one output per server",Earliest finish + triage,50,success_pct,6.598674083091039,6.29620924086809,6.903207030321092,10
+main,"DQN, one output per server",Fastest CPU,50,success_pct,37.55683440070148,37.23669927990683,37.83796179902584,10
+main,"DQN, one output per server",Least loaded,50,success_pct,29.652843727212137,29.30212514383744,30.04251883874348,10
+main,"DQN, one output per server",Nearest server,50,success_pct,68.03804945143291,67.53932270451185,68.48025839479178,10
+main,"DQN, one output per server",PPO (same features),50,success_pct,2.6380700710774874,2.4597588390368235,2.7886822002097924,10
+main,"DQN, one output per server",Random,50,success_pct,52.38982510918902,51.81409390227592,52.946684339448744,10
+main,"DQN, one output per server",w/o deadline features,50,success_pct,13.484525221862189,13.205757794061828,13.720920609951834,10
+main,"DQN, one output per server",w/o finish-time estimates,50,success_pct,1.2221455391704623,1.0668730589946294,1.386083785657881,10
+main,"DQN, one output per server",w/o load features,50,success_pct,0.01082611540262377,-0.08231626797823818,0.1064645401477846,10
+main,Double DQN (ours),DQN (same features),50,success_pct,-0.44017946513570505,-0.540223562815878,-0.3346297858543355,10
+main,Double DQN (ours),"DQN, one output per server",50,success_pct,0.31813295828253274,0.1929239512765758,0.4371908646033591,10
+main,Double DQN (ours),Dataset assignment,50,success_pct,51.17919281341027,50.637697137573056,51.603367885019225,10
+main,Double DQN (ours),Deadline best-fit,50,success_pct,7.577819539613988,7.241424317055045,7.9174042284366335,10
+main,Double DQN (ours),Earliest finish,50,success_pct,6.87569897478144,6.662152215324461,7.115410077339977,10
+main,Double DQN (ours),Earliest finish + triage,50,success_pct,6.916807041373572,6.65943488116009,7.176699017662425,10
+main,Double DQN (ours),Fastest CPU,50,success_pct,37.874967358984016,37.563737375183,38.16553991381894,10
+main,Double DQN (ours),Least loaded,50,success_pct,29.97097668549467,29.60025432745679,30.36031436884447,10
+main,Double DQN (ours),Nearest server,50,success_pct,68.35618240971544,67.91902896497271,68.74794103450844,10
+main,Double DQN (ours),PPO (same features),50,success_pct,2.95620302936002,2.818987472086916,3.0821594218809594,10
+main,Double DQN (ours),Random,50,success_pct,52.707958067471544,52.15411592724721,53.26861520389212,10
+main,Double DQN (ours),w/o deadline features,50,success_pct,13.802658180144721,13.540643105087618,14.056909499617282,10
+main,Double DQN (ours),w/o finish-time estimates,50,success_pct,1.540278497452995,1.3511779041677754,1.754342346943952,10
+main,Double DQN (ours),w/o load features,50,success_pct,0.32895907368515653,0.20824434261475377,0.4602627355020368,10
+main,PPO (same features),DQN (same features),50,success_pct,-3.3963824944957253,-3.513868661031405,-3.2730228924133526,10
+main,PPO (same features),"DQN, one output per server",50,success_pct,-2.6380700710774874,-2.7886822002097924,-2.459758839036823,10
+main,PPO (same features),Dataset assignment,50,success_pct,48.222989784050256,47.72126948405336,48.649167808994065,10
+main,PPO (same features),Deadline best-fit,50,success_pct,4.621616510253968,4.299790416860175,4.940883134918901,10
+main,PPO (same features),Double DQN (ours),50,success_pct,-2.95620302936002,-3.0821594218809594,-2.818987472086916,10
+main,PPO (same features),Earliest finish,50,success_pct,3.9194959454214198,3.7485917360643435,4.091578326018963,10
+main,PPO (same features),Earliest finish + triage,50,success_pct,3.960604012013552,3.701493527279284,4.238891654619588,10
+main,PPO (same features),Fastest CPU,50,success_pct,34.91876432962399,34.62810479176354,35.176043121054256,10
+main,PPO (same features),Least loaded,50,success_pct,27.01477365613465,26.65337207353739,27.365157203387437,10
+main,PPO (same features),Nearest server,50,success_pct,65.39997938035543,65.04304460725447,65.72589582762349,10
+main,PPO (same features),Random,50,success_pct,49.751755038111526,49.309804957343545,50.20820030075998,10
+main,PPO (same features),w/o deadline features,50,success_pct,10.846455150784701,10.637336184402612,11.035260747122763,10
+main,PPO (same features),w/o finish-time estimates,50,success_pct,-1.415924531907025,-1.5944634611756436,-1.2385354639122486,10
+main,PPO (same features),w/o load features,50,success_pct,-2.6272439556748637,-2.7451080291451673,-2.500186716799037,10
+main,w/o deadline features,DQN (same features),50,success_pct,-14.242837645280426,-14.436892234606198,-14.036406475087299,10
+main,w/o deadline features,"DQN, one output per server",50,success_pct,-13.484525221862189,-13.720920609951834,-13.205757794061828,10
+main,w/o deadline features,Dataset assignment,50,success_pct,37.37653463326554,36.792685947556066,37.910581783404815,10
+main,w/o deadline features,Deadline best-fit,50,success_pct,-6.224838640530732,-6.537424753912952,-5.933950291290349,10
+main,w/o deadline features,Double DQN (ours),50,success_pct,-13.802658180144721,-14.056909499617282,-13.540643105087618,10
+main,w/o deadline features,Earliest finish,50,success_pct,-6.92695920536328,-7.109933879552335,-6.755420247864789,10
+main,w/o deadline features,Earliest finish + triage,50,success_pct,-6.885851138771147,-7.168407514064539,-6.59847424224873,10
+main,w/o deadline features,Fastest CPU,50,success_pct,24.072309178839298,23.774074740098936,24.33200501582399,10
+main,w/o deadline features,Least loaded,50,success_pct,16.16831850534995,15.734844750113078,16.64135985831502,10
+main,w/o deadline features,Nearest server,50,success_pct,54.55352422957073,54.08425079261143,55.026957802554946,10
+main,w/o deadline features,PPO (same features),50,success_pct,-10.846455150784701,-11.035260747122763,-10.637336184402612,10
+main,w/o deadline features,Random,50,success_pct,38.905299887326834,38.435574260430776,39.41316943495074,10
+main,w/o deadline features,w/o finish-time estimates,50,success_pct,-12.262379682691725,-12.440993408665133,-12.063953949487864,10
+main,w/o deadline features,w/o load features,50,success_pct,-13.473699106459563,-13.694177827838871,-13.22848528868508,10
+main,w/o finish-time estimates,DQN (same features),50,success_pct,-1.9804579625887002,-2.1439504492585786,-1.7978175738302202,10
+main,w/o finish-time estimates,"DQN, one output per server",50,success_pct,-1.2221455391704623,-1.386083785657881,-1.0668730589946294,10
+main,w/o finish-time estimates,Dataset assignment,50,success_pct,49.63891431595728,49.11584879912036,50.13406006248249,10
+main,w/o finish-time estimates,Deadline best-fit,50,success_pct,6.037541042160994,5.699750446571829,6.3944716285335055,10
+main,w/o finish-time estimates,Double DQN (ours),50,success_pct,-1.540278497452995,-1.754342346943952,-1.3511779041677754,10
+main,w/o finish-time estimates,Earliest finish,50,success_pct,5.335420477328445,5.202274457256227,5.471969904335852,10
+main,w/o finish-time estimates,Earliest finish + triage,50,success_pct,5.3765285439205766,5.144263803771733,5.64529670167313,10
+main,w/o finish-time estimates,Fastest CPU,50,success_pct,36.33468886153102,36.06916695875961,36.57896175800939,10
+main,w/o finish-time estimates,Least loaded,50,success_pct,28.430698188041674,28.084553691771855,28.823645510245697,10
+main,w/o finish-time estimates,Nearest server,50,success_pct,66.81590391226246,66.31147546413393,67.29118187296395,10
+main,w/o finish-time estimates,PPO (same features),50,success_pct,1.415924531907025,1.2385354639122486,1.5944634611756436,10
+main,w/o finish-time estimates,Random,50,success_pct,51.167679570018564,50.65781839682923,51.681040576329465,10
+main,w/o finish-time estimates,w/o deadline features,50,success_pct,12.262379682691725,12.063953949487864,12.440993408665133,10
+main,w/o finish-time estimates,w/o load features,50,success_pct,-1.2113194237678386,-1.3314462591889684,-1.0734949198416388,10
+main,w/o load features,DQN (same features),50,success_pct,-0.7691385388208616,-0.8784784863811423,-0.6473318283901325,10
+main,w/o load features,"DQN, one output per server",50,success_pct,-0.01082611540262377,-0.10646454014778456,0.0823162679782382,10
+main,w/o load features,Dataset assignment,50,success_pct,50.85023373972511,50.347085674005086,51.3102631104697,10
+main,w/o load features,Deadline best-fit,50,success_pct,7.248860465928831,6.951875721913049,7.562404565416482,10
+main,w/o load features,Double DQN (ours),50,success_pct,-0.32895907368515653,-0.4602627355020367,-0.2082443426147537,10
+main,w/o load features,Earliest finish,50,success_pct,6.5467399010962835,6.397759028509408,6.709486343248164,10
+main,w/o load features,Earliest finish + triage,50,success_pct,6.587847967688416,6.352813096808595,6.844564632360868,10
+main,w/o load features,Fastest CPU,50,success_pct,37.54600828529886,37.27357492524333,37.786149029703964,10
+main,w/o load features,Least loaded,50,success_pct,29.642017611809514,29.34579610050152,29.955432974946987,10
+main,w/o load features,Nearest server,50,success_pct,68.02722333603029,67.5736905920799,68.43829713536361,10
+main,w/o load features,PPO (same features),50,success_pct,2.6272439556748637,2.500186716799037,2.7451080291451673,10
+main,w/o load features,Random,50,success_pct,52.3789989937864,51.86680821726115,52.863792716805165,10
+main,w/o load features,w/o deadline features,50,success_pct,13.473699106459563,13.22848528868508,13.694177827838871,10
+main,w/o load features,w/o finish-time estimates,50,success_pct,1.2113194237678386,1.0734949198416388,1.3314462591889684,10
+main,DQN (same features),"DQN, one output per server",75,success_pct,1.7996670289950714,1.658392872356437,1.9443652435111787,10
+main,DQN (same features),Dataset assignment,75,success_pct,46.264591115091775,45.831506475278374,46.676567852971736,10
+main,DQN (same features),Deadline best-fit,75,success_pct,7.924022130130815,7.7276604068333095,8.14795615299258,10
+main,DQN (same features),Double DQN (ours),75,success_pct,0.12907275585058642,0.04560998266293009,0.20691465957999053,10
+main,DQN (same features),Earliest finish,75,success_pct,7.325556844068825,7.137755579634659,7.502246261224923,10
+main,DQN (same features),Earliest finish + triage,75,success_pct,7.14445063296871,6.851120111836014,7.381133348327102,10
+main,DQN (same features),Fastest CPU,75,success_pct,42.467708068096485,42.04475266334346,42.85742510394643,10
+main,DQN (same features),Least loaded,75,success_pct,30.720530612790224,30.252602346709743,31.111211892050587,10
+main,DQN (same features),Nearest server,75,success_pct,62.723503399327285,62.253053919060676,63.1365077420207,10
+main,DQN (same features),PPO (same features),75,success_pct,2.691092323105314,2.5084766079066187,2.8521209117017565,10
+main,DQN (same features),Random,75,success_pct,49.137980013840426,48.78042208674489,49.45654064041849,10
+main,DQN (same features),w/o deadline features,75,success_pct,13.250767027088973,13.047187165477439,13.452358247300463,10
+main,DQN (same features),w/o finish-time estimates,75,success_pct,3.0243685967375997,2.8881588875892534,3.166026368575425,10
+main,DQN (same features),w/o load features,75,success_pct,1.043101731780719,0.9162778547572178,1.1553588138052706,10
+main,"DQN, one output per server",DQN (same features),75,success_pct,-1.7996670289950714,-1.9443652435111787,-1.658392872356437,10
+main,"DQN, one output per server",Dataset assignment,75,success_pct,44.4649240860967,44.07016354030861,44.874597121681894,10
+main,"DQN, one output per server",Deadline best-fit,75,success_pct,6.124355101135744,5.93236741734133,6.321203911923794,10
+main,"DQN, one output per server",Double DQN (ours),75,success_pct,-1.670594273144485,-1.7682971348756042,-1.582960666715287,10
+main,"DQN, one output per server",Earliest finish,75,success_pct,5.525889815073753,5.338811397955493,5.712184910571692,10
+main,"DQN, one output per server",Earliest finish + triage,75,success_pct,5.344783603973638,5.112803730827296,5.563840626878896,10
+main,"DQN, one output per server",Fastest CPU,75,success_pct,40.668041039101404,40.345046521871,40.96391823300089,10
+main,"DQN, one output per server",Least loaded,75,success_pct,28.920863583795153,28.535815818138452,29.254833065677637,10
+main,"DQN, one output per server",Nearest server,75,success_pct,60.92383637033222,60.50871546150684,61.34977365273401,10
+main,"DQN, one output per server",PPO (same features),75,success_pct,0.8914252941102425,0.7241630760506287,1.0721264152652155,10
+main,"DQN, one output per server",Random,75,success_pct,47.33831298484536,47.007850371007095,47.61849576850289,10
+main,"DQN, one output per server",w/o deadline features,75,success_pct,11.4510999980939,11.31246193065504,11.605142422445818,10
+main,"DQN, one output per server",w/o finish-time estimates,75,success_pct,1.2247015677425281,1.0624293630842538,1.3974220972751492,10
+main,"DQN, one output per server",w/o load features,75,success_pct,-0.7565652972143525,-0.8817088779466951,-0.6234164290046768,10
+main,Double DQN (ours),DQN (same features),75,success_pct,-0.12907275585058642,-0.2069146595799905,-0.04560998266293005,10
+main,Double DQN (ours),"DQN, one output per server",75,success_pct,1.670594273144485,1.582960666715287,1.7682971348756042,10
+main,Double DQN (ours),Dataset assignment,75,success_pct,46.13551835924118,45.73503992295772,46.53581382952738,10
+main,Double DQN (ours),Deadline best-fit,75,success_pct,7.794949374280229,7.622010580497293,7.999494341604812,10
+main,Double DQN (ours),Earliest finish,75,success_pct,7.196484088218239,7.044629249596537,7.33695440586337,10
+main,Double DQN (ours),Earliest finish + triage,75,success_pct,7.015377877118124,6.791647066985331,7.202035486382671,10
+main,Double DQN (ours),Fastest CPU,75,success_pct,42.338635312245906,41.98335150674418,42.65551949233452,10
+main,Double DQN (ours),Least loaded,75,success_pct,30.591457856939638,30.19718051149961,30.931893376724403,10
+main,Double DQN (ours),Nearest server,75,success_pct,62.5944306434767,62.18444993552378,62.99481402406282,10
+main,Double DQN (ours),PPO (same features),75,success_pct,2.5620195672547275,2.4312018320789757,2.691772548231999,10
+main,Double DQN (ours),Random,75,success_pct,49.00890725798984,48.70609920803384,49.277077618808406,10
+main,Double DQN (ours),w/o deadline features,75,success_pct,13.121694271238386,12.96209213381519,13.296026834525637,10
+main,Double DQN (ours),w/o finish-time estimates,75,success_pct,2.8952958408870133,2.7921432182334645,3.0106922211654035,10
+main,Double DQN (ours),w/o load features,75,success_pct,0.9140289759301325,0.852284836029266,0.9788061121102113,10
+main,PPO (same features),DQN (same features),75,success_pct,-2.691092323105314,-2.8521209117017565,-2.5084766079066183,10
+main,PPO (same features),"DQN, one output per server",75,success_pct,-0.8914252941102425,-1.0721264152652155,-0.7241630760506287,10
+main,PPO (same features),Dataset assignment,75,success_pct,43.57349879198646,43.1812420561671,43.977446076672585,10
+main,PPO (same features),Deadline best-fit,75,success_pct,5.232929807025501,5.099724215974959,5.381338986932181,10
+main,PPO (same features),Double DQN (ours),75,success_pct,-2.5620195672547275,-2.691772548231999,-2.4312018320789757,10
+main,PPO (same features),Earliest finish,75,success_pct,4.63446452096351,4.509509873358722,4.774170417766159,10
+main,PPO (same features),Earliest finish + triage,75,success_pct,4.453358309863395,4.234000059517083,4.704296202107044,10
+main,PPO (same features),Fastest CPU,75,success_pct,39.776615744991176,39.475618181163824,40.08168492915454,10
+main,PPO (same features),Least loaded,75,success_pct,28.029438289684908,27.652825630170575,28.409733604621508,10
+main,PPO (same features),Nearest server,75,success_pct,60.032411076221976,59.690824264726515,60.36187475279782,10
+main,PPO (same features),Random,75,success_pct,46.44688769073512,46.143308800519996,46.75695895516893,10
+main,PPO (same features),w/o deadline features,75,success_pct,10.55967470398366,10.373860901311401,10.742560938601825,10
+main,PPO (same features),w/o finish-time estimates,75,success_pct,0.33327627363228557,0.21439965867536467,0.4548212485590885,10
+main,PPO (same features),w/o load features,75,success_pct,-1.6479905913245951,-1.803108224697259,-1.4808958079442174,10
+main,w/o deadline features,DQN (same features),75,success_pct,-13.250767027088973,-13.452358247300463,-13.047187165477439,10
+main,w/o deadline features,"DQN, one output per server",75,success_pct,-11.4510999980939,-11.605142422445818,-11.31246193065504,10
+main,w/o deadline features,Dataset assignment,75,success_pct,33.013824088002806,32.56461353772657,33.46898458259045,10
+main,w/o deadline features,Deadline best-fit,75,success_pct,-5.326744896958157,-5.468599519190062,-5.201321262330565,10
+main,w/o deadline features,Double DQN (ours),75,success_pct,-13.121694271238386,-13.296026834525637,-12.96209213381519,10
+main,w/o deadline features,Earliest finish,75,success_pct,-5.925210183020148,-6.100704614241786,-5.7478160583300495,10
+main,w/o deadline features,Earliest finish + triage,75,success_pct,-6.106316394120263,-6.322402185808807,-5.882462831625954,10
+main,w/o deadline features,Fastest CPU,75,success_pct,29.216941041007516,28.832981236114172,29.593968418264556,10
+main,w/o deadline features,Least loaded,75,success_pct,17.469763585701248,17.131674655925654,17.793203003812277,10
+main,w/o deadline features,Nearest server,75,success_pct,49.472736372238316,49.05179001570651,49.94413095672598,10
+main,w/o deadline features,PPO (same features),75,success_pct,-10.55967470398366,-10.742560938601825,-10.373860901311401,10
+main,w/o deadline features,Random,75,success_pct,35.88721298675146,35.536869029289086,36.19055253958329,10
+main,w/o deadline features,w/o finish-time estimates,75,success_pct,-10.226398430351372,-10.415592108923846,-10.051998530494428,10
+main,w/o deadline features,w/o load features,75,success_pct,-12.207665295308255,-12.394963038580299,-12.043290295426035,10
+main,w/o finish-time estimates,DQN (same features),75,success_pct,-3.0243685967375997,-3.166026368575425,-2.8881588875892534,10
+main,w/o finish-time estimates,"DQN, one output per server",75,success_pct,-1.2247015677425281,-1.3974220972751492,-1.0624293630842538,10
+main,w/o finish-time estimates,Dataset assignment,75,success_pct,43.24022251835417,42.83722404530278,43.63890608182115,10
+main,w/o finish-time estimates,Deadline best-fit,75,success_pct,4.899653533393216,4.72704039878413,5.092181096511138,10
+main,w/o finish-time estimates,Double DQN (ours),75,success_pct,-2.8952958408870133,-3.0106922211654035,-2.7921432182334645,10
+main,w/o finish-time estimates,Earliest finish,75,success_pct,4.301188247331225,4.188966387708041,4.421824177014205,10
+main,w/o finish-time estimates,Earliest finish + triage,75,success_pct,4.12008203623111,3.8924490138651584,4.336157296929805,10
+main,w/o finish-time estimates,Fastest CPU,75,success_pct,39.44333947135888,39.07430902999901,39.800675399704545,10
+main,w/o finish-time estimates,Least loaded,75,success_pct,27.696162016052625,27.320047233772396,28.036174286051068,10
+main,w/o finish-time estimates,Nearest server,75,success_pct,59.6991348025897,59.3037569679973,60.094941153219615,10
+main,w/o finish-time estimates,PPO (same features),75,success_pct,-0.33327627363228557,-0.45482124855908845,-0.2143996586753646,10
+main,w/o finish-time estimates,Random,75,success_pct,46.113611417102824,45.84205030459696,46.36826549792184,10
+main,w/o finish-time estimates,w/o deadline features,75,success_pct,10.226398430351372,10.051998530494428,10.415592108923846,10
+main,w/o finish-time estimates,w/o load features,75,success_pct,-1.9812668649568805,-2.1319762303119494,-1.8399882240327616,10
+main,w/o load features,DQN (same features),75,success_pct,-1.043101731780719,-1.1553588138052706,-0.9162778547572178,10
+main,w/o load features,"DQN, one output per server",75,success_pct,0.7565652972143525,0.6234164290046768,0.8817088779466951,10
+main,w/o load features,Dataset assignment,75,success_pct,45.22148938331105,44.83065700203039,45.626500262056595,10
+main,w/o load features,Deadline best-fit,75,success_pct,6.880920398350097,6.677801563696215,7.103016682898524,10
+main,w/o load features,Double DQN (ours),75,success_pct,-0.9140289759301325,-0.9788061121102113,-0.8522848360292659,10
+main,w/o load features,Earliest finish,75,success_pct,6.282455112288106,6.117863989119376,6.438407513667538,10
+main,w/o load features,Earliest finish + triage,75,success_pct,6.101348901187991,5.920202872115049,6.254255008365757,10
+main,w/o load features,Fastest CPU,75,success_pct,41.42460633631577,41.05619979680188,41.75139028293351,10
+main,w/o load features,Least loaded,75,success_pct,29.6774288810095,29.31097782467603,30.007120372595097,10
+main,w/o load features,Nearest server,75,success_pct,61.680401667546576,61.292482798394396,62.07863315414288,10
+main,w/o load features,PPO (same features),75,success_pct,1.6479905913245951,1.4808958079442174,1.803108224697259,10
+main,w/o load features,Random,75,success_pct,48.09487828205971,47.81773050345429,48.34985583123581,10
+main,w/o load features,w/o deadline features,75,success_pct,12.207665295308255,12.043290295426035,12.394963038580299,10
+main,w/o load features,w/o finish-time estimates,75,success_pct,1.9812668649568805,1.8399882240327616,2.1319762303119494,10
+main,DQN (same features),"DQN, one output per server",100,success_pct,3.044065091569242,2.93342896548938,3.1592098401445896,10
+main,DQN (same features),Dataset assignment,100,success_pct,39.81737208142274,39.599636728191804,40.016196235439736,10
+main,DQN (same features),Deadline best-fit,100,success_pct,7.322031773335427,7.157241608931964,7.485243402737108,10
+main,DQN (same features),Double DQN (ours),100,success_pct,0.42119350636387054,0.3677327765968547,0.4790128828980101,10
+main,DQN (same features),Earliest finish,100,success_pct,7.490365864159733,7.366299301416353,7.615945361891561,10
+main,DQN (same features),Earliest finish + triage,100,success_pct,5.583759848603325,5.386872628169189,5.7902716239888266,10
+main,DQN (same features),Fastest CPU,100,success_pct,40.24706922502432,40.10880435907486,40.39077997295825,10
+main,DQN (same features),Least loaded,100,success_pct,29.00411248229319,28.807998480192484,29.205535369941842,10
+main,DQN (same features),Nearest server,100,success_pct,54.784642549536315,54.50087014209491,55.10714544102134,10
+main,DQN (same features),PPO (same features),100,success_pct,1.9214008569299772,1.8635142683712926,1.9863153259806334,10
+main,DQN (same features),Random,100,success_pct,43.39246347956788,43.03084029871695,43.761241808302096,10
+main,DQN (same features),w/o deadline features,100,success_pct,13.796601002951196,13.651206282682802,13.946749171619688,10
+main,DQN (same features),w/o finish-time estimates,100,success_pct,4.632021823978095,4.498323463198059,4.758051911395662,10
+main,DQN (same features),w/o load features,100,success_pct,1.3320019861100285,1.2512967790390257,1.40973894536429,10
+main,"DQN, one output per server",DQN (same features),100,success_pct,-3.044065091569242,-3.1592098401445896,-2.93342896548938,10
+main,"DQN, one output per server",Dataset assignment,100,success_pct,36.7733069898535,36.52650896682152,37.01647537649367,10
+main,"DQN, one output per server",Deadline best-fit,100,success_pct,4.277966681766184,4.054932594158238,4.527256303927956,10
+main,"DQN, one output per server",Double DQN (ours),100,success_pct,-2.6228715852053717,-2.7187448777377767,-2.5202939691469224,10
+main,"DQN, one output per server",Earliest finish,100,success_pct,4.44630077259049,4.248683908929829,4.660502097753836,10
+main,"DQN, one output per server",Earliest finish + triage,100,success_pct,2.539694757034083,2.321231232848915,2.734174480577715,10
+main,"DQN, one output per server",Fastest CPU,100,success_pct,37.203004133455075,37.07284142256696,37.336043922353184,10
+main,"DQN, one output per server",Least loaded,100,success_pct,25.96004739072395,25.724503693353903,26.22018769427903,10
+main,"DQN, one output per server",Nearest server,100,success_pct,51.740577457967085,51.43588409217241,52.066823699935455,10
+main,"DQN, one output per server",PPO (same features),100,success_pct,-1.1226642346392652,-1.240402294084886,-0.9804071038541262,10
+main,"DQN, one output per server",Random,100,success_pct,40.348398387998635,39.98969220848933,40.70265976046206,10
+main,"DQN, one output per server",w/o deadline features,100,success_pct,10.75253591138195,10.557392544966278,10.8948641937527,10
+main,"DQN, one output per server",w/o finish-time estimates,100,success_pct,1.587956732408852,1.4197303442635438,1.7519506317730402,10
+main,"DQN, one output per server",w/o load features,100,success_pct,-1.712063105459214,-1.8580719099941374,-1.5586571452775058,10
+main,Double DQN (ours),DQN (same features),100,success_pct,-0.42119350636387054,-0.47901288289801,-0.3677327765968547,10
+main,Double DQN (ours),"DQN, one output per server",100,success_pct,2.6228715852053717,2.5202939691469224,2.7187448777377767,10
+main,Double DQN (ours),Dataset assignment,100,success_pct,39.396178575058876,39.182994053447295,39.61006294348587,10
+main,Double DQN (ours),Deadline best-fit,100,success_pct,6.900838266971556,6.731221892951483,7.077244678150774,10
+main,Double DQN (ours),Earliest finish,100,success_pct,7.069172357795861,6.92970944185541,7.204744044889452,10
+main,Double DQN (ours),Earliest finish + triage,100,success_pct,5.1625663422394545,4.921739555070847,5.389366134555855,10
+main,Double DQN (ours),Fastest CPU,100,success_pct,39.82587571866044,39.68769661559094,39.977858711104936,10
+main,Double DQN (ours),Least loaded,100,success_pct,28.582918975929324,28.374878586245543,28.806839279600357,10
+main,Double DQN (ours),Nearest server,100,success_pct,54.363449043172444,54.05763593654207,54.69914139968865,10
+main,Double DQN (ours),PPO (same features),100,success_pct,1.5002073505661067,1.4076128211867232,1.5809693594306702,10
+main,Double DQN (ours),Random,100,success_pct,42.971269973204,42.60175792526503,43.36182922416147,10
+main,Double DQN (ours),w/o deadline features,100,success_pct,13.37540749658732,13.235172114157084,13.507161840717158,10
+main,Double DQN (ours),w/o finish-time estimates,100,success_pct,4.210828317614224,4.060613231977599,4.3571571670259335,10
+main,Double DQN (ours),w/o load features,100,success_pct,0.910808479746158,0.8320628704332499,0.9909352708546274,10
+main,PPO (same features),DQN (same features),100,success_pct,-1.9214008569299772,-1.9863153259806332,-1.8635142683712926,10
+main,PPO (same features),"DQN, one output per server",100,success_pct,1.1226642346392652,0.9804071038541264,1.240402294084886,10
+main,PPO (same features),Dataset assignment,100,success_pct,37.89597122449277,37.67897429957994,38.109344131238444,10
+main,PPO (same features),Deadline best-fit,100,success_pct,5.400630916405449,5.236161482268627,5.550736428968326,10
+main,PPO (same features),Double DQN (ours),100,success_pct,-1.5002073505661067,-1.58096935943067,-1.4076128211867232,10
+main,PPO (same features),Earliest finish,100,success_pct,5.568965007229755,5.453764705845748,5.6725203188329045,10
+main,PPO (same features),Earliest finish + triage,100,success_pct,3.662358991673348,3.4758402606147762,3.8495946208698797,10
+main,PPO (same features),Fastest CPU,100,success_pct,38.325668368094334,38.16675552501863,38.482232824745545,10
+main,PPO (same features),Least loaded,100,success_pct,27.082711625363213,26.855555404524996,27.310957530969695,10
+main,PPO (same features),Nearest server,100,success_pct,52.863241692606344,52.58492443632955,53.17288973239917,10
+main,PPO (same features),Random,100,success_pct,41.471062622637895,41.11938307270029,41.839124763884804,10
+main,PPO (same features),w/o deadline features,100,success_pct,11.875200146021214,11.68735870109724,12.067001376119705,10
+main,PPO (same features),w/o finish-time estimates,100,success_pct,2.710620967048117,2.548547386885315,2.857934881874175,10
+main,PPO (same features),w/o load features,100,success_pct,-0.5893988708199487,-0.6817198340237807,-0.4885821909700176,10
+main,w/o deadline features,DQN (same features),100,success_pct,-13.796601002951196,-13.946749171619688,-13.651206282682802,10
+main,w/o deadline features,"DQN, one output per server",100,success_pct,-10.75253591138195,-10.8948641937527,-10.557392544966278,10
+main,w/o deadline features,Dataset assignment,100,success_pct,26.02077107847155,25.738321766261738,26.290661524008005,10
+main,w/o deadline features,Deadline best-fit,100,success_pct,-6.474569229615765,-6.697145269907969,-6.254881391094496,10
+main,w/o deadline features,Double DQN (ours),100,success_pct,-13.37540749658732,-13.507161840717158,-13.235172114157084,10
+main,w/o deadline features,Earliest finish,100,success_pct,-6.306235138791459,-6.524070096442256,-6.104363437708268,10
+main,w/o deadline features,Earliest finish + triage,100,success_pct,-8.212841154347867,-8.536399937558548,-7.894827557655967,10
+main,w/o deadline features,Fastest CPU,100,success_pct,26.45046822207312,26.2729785023381,26.644267149858777,10
+main,w/o deadline features,Least loaded,100,success_pct,15.207511479342003,14.998355942868038,15.481106952060864,10
+main,w/o deadline features,Nearest server,100,success_pct,40.98804154658513,40.60203114799227,41.42014548622332,10
+main,w/o deadline features,PPO (same features),100,success_pct,-11.875200146021214,-12.067001376119705,-11.68735870109724,10
+main,w/o deadline features,Random,100,success_pct,29.59586247661668,29.201845239178244,30.010576664154218,10
+main,w/o deadline features,w/o finish-time estimates,100,success_pct,-9.164579178973096,-9.363815192627017,-8.958137954643275,10
+main,w/o deadline features,w/o load features,100,success_pct,-12.464599016841163,-12.645257950195537,-12.296800080635283,10
+main,w/o finish-time estimates,DQN (same features),100,success_pct,-4.632021823978095,-4.758051911395662,-4.498323463198058,10
+main,w/o finish-time estimates,"DQN, one output per server",100,success_pct,-1.587956732408852,-1.7519506317730402,-1.4197303442635438,10
+main,w/o finish-time estimates,Dataset assignment,100,success_pct,35.185350257444654,34.91215408727668,35.410974693909345,10
+main,w/o finish-time estimates,Deadline best-fit,100,success_pct,2.690009949357332,2.4664385505424122,2.9367755044863824,10
+main,w/o finish-time estimates,Double DQN (ours),100,success_pct,-4.210828317614224,-4.357157167025933,-4.060613231977599,10
+main,w/o finish-time estimates,Earliest finish,100,success_pct,2.8583440401816382,2.6810807798659964,3.065565552764658,10
+main,w/o finish-time estimates,Earliest finish + triage,100,success_pct,0.9517380246252308,0.7571464029594203,1.1354280932214098,10
+main,w/o finish-time estimates,Fastest CPU,100,success_pct,35.61504740104622,35.424757175542695,35.817614629316964,10
+main,w/o finish-time estimates,Least loaded,100,success_pct,24.3720906583151,24.219455959187997,24.52239834500586,10
+main,w/o finish-time estimates,Nearest server,100,success_pct,50.15262072555823,49.867931400045556,50.458319665271745,10
+main,w/o finish-time estimates,PPO (same features),100,success_pct,-2.710620967048117,-2.857934881874175,-2.548547386885315,10
+main,w/o finish-time estimates,Random,100,success_pct,38.76044165558978,38.464516914013245,39.08246714439961,10
+main,w/o finish-time estimates,w/o deadline features,100,success_pct,9.164579178973096,8.958137954643275,9.363815192627017,10
+main,w/o finish-time estimates,w/o load features,100,success_pct,-3.300019837868066,-3.4887686763086587,-3.10097271483007,10
+main,w/o load features,DQN (same features),100,success_pct,-1.3320019861100285,-1.40973894536429,-1.2512967790390257,10
+main,w/o load features,"DQN, one output per server",100,success_pct,1.712063105459214,1.558657145277506,1.8580719099941374,10
+main,w/o load features,Dataset assignment,100,success_pct,38.48537009531272,38.274169501636536,38.7220696275966,10
+main,w/o load features,Deadline best-fit,100,success_pct,5.990029787225398,5.808737334864304,6.165722626192395,10
+main,w/o load features,Double DQN (ours),100,success_pct,-0.910808479746158,-0.9909352708546274,-0.8320628704332499,10
+main,w/o load features,Earliest finish,100,success_pct,6.158363878049704,5.990528176672673,6.301247606985156,10
+main,w/o load features,Earliest finish + triage,100,success_pct,4.251757862493297,4.016263378591435,4.5004491189122895,10
+main,w/o load features,Fastest CPU,100,success_pct,38.91506723891429,38.76333921056219,39.068247481601176,10
+main,w/o load features,Least loaded,100,success_pct,27.67211049618316,27.448195026255405,27.906766886939874,10
+main,w/o load features,Nearest server,100,success_pct,53.45264056342629,53.14361445169922,53.78328669662949,10
+main,w/o load features,PPO (same features),100,success_pct,0.5893988708199487,0.4885821909700176,0.6817198340237807,10
+main,w/o load features,Random,100,success_pct,42.060461493457844,41.65756917084183,42.467881673826625,10
+main,w/o load features,w/o deadline features,100,success_pct,12.464599016841163,12.296800080635283,12.645257950195537,10
+main,w/o load features,w/o finish-time estimates,100,success_pct,3.300019837868066,3.10097271483007,3.4887686763086587,10
+stale-0ms,Double DQN (ours),Deadline best-fit,50,success_pct,7.577819539613988,7.241424317055045,7.9174042284366335,10
+stale-0ms,Double DQN (ours),Double DQN trained with 100 ms reports,50,success_pct,-0.6849148133170857,-0.7878958719847446,-0.5896024059484283,10
+stale-0ms,Double DQN (ours),Earliest finish,50,success_pct,6.87569897478144,6.662152215324461,7.115410077339977,10
+stale-0ms,Double DQN (ours),Earliest finish + triage,50,success_pct,6.916807041373572,6.65943488116009,7.176699017662425,10
+stale-0ms,Double DQN (ours),Least loaded,50,success_pct,29.97097668549467,29.60025432745679,30.36031436884447,10
+stale-0ms,Double DQN trained with 100 ms reports,Deadline best-fit,50,success_pct,8.262734352931073,7.981649432057477,8.573908641987053,10
+stale-0ms,Double DQN trained with 100 ms reports,Double DQN (ours),50,success_pct,0.6849148133170857,0.5896024059484283,0.7878958719847446,10
+stale-0ms,Double DQN trained with 100 ms reports,Earliest finish,50,success_pct,7.560613788098526,7.393278877288704,7.748076880797061,10
+stale-0ms,Double DQN trained with 100 ms reports,Earliest finish + triage,50,success_pct,7.601721854690657,7.351798283885938,7.881806836632473,10
+stale-0ms,Double DQN trained with 100 ms reports,Least loaded,50,success_pct,30.65589149881176,30.29522950990537,31.02214568007551,10
+stale-100ms,Double DQN (ours),Deadline best-fit,50,success_pct,6.766615301769912,6.5254206554383645,7.041298404985632,10
+stale-100ms,Double DQN (ours),Double DQN trained with 100 ms reports,50,success_pct,-0.8660798387774804,-0.9662572236710805,-0.758182694833148,10
+stale-100ms,Double DQN (ours),Earliest finish,50,success_pct,5.473075158077364,5.261334293359157,5.687991083584308,10
+stale-100ms,Double DQN (ours),Earliest finish + triage,50,success_pct,5.598388166095701,5.390517150090583,5.779770242785533,10
+stale-100ms,Double DQN (ours),Least loaded,50,success_pct,33.28498687760683,32.90840725821054,33.69353119584039,10
+stale-100ms,Double DQN trained with 100 ms reports,Deadline best-fit,50,success_pct,7.632695140547392,7.414620089597956,7.841471010278329,10
+stale-100ms,Double DQN trained with 100 ms reports,Double DQN (ours),50,success_pct,0.8660798387774804,0.758182694833148,0.9662572236710806,10
+stale-100ms,Double DQN trained with 100 ms reports,Earliest finish,50,success_pct,6.339154996854845,6.142211862057008,6.558442177869611,10
+stale-100ms,Double DQN trained with 100 ms reports,Earliest finish + triage,50,success_pct,6.464468004873181,6.280724043061877,6.610180195847122,10
+stale-100ms,Double DQN trained with 100 ms reports,Least loaded,50,success_pct,34.15106671638431,33.771338273827276,34.58739905850043,10
+stale-250ms,Double DQN (ours),Deadline best-fit,50,success_pct,5.8221278708317366,5.531059283233957,6.124258976353778,10
+stale-250ms,Double DQN (ours),Double DQN trained with 100 ms reports,50,success_pct,-1.8155275147578294,-1.9377891905703901,-1.7010613513348365,10
+stale-250ms,Double DQN (ours),Earliest finish,50,success_pct,4.873533872048761,4.4957350907988936,5.2601812028606725,10
+stale-250ms,Double DQN (ours),Earliest finish + triage,50,success_pct,4.8727692021384055,4.616652187446227,5.111279844229813,10
+stale-250ms,Double DQN (ours),Least loaded,50,success_pct,33.2063667723196,32.926800008195144,33.45736333190093,10
+stale-250ms,Double DQN trained with 100 ms reports,Deadline best-fit,50,success_pct,7.637655385589566,7.415410997345181,7.848755950733718,10
+stale-250ms,Double DQN trained with 100 ms reports,Double DQN (ours),50,success_pct,1.8155275147578294,1.7010613513348365,1.9377891905703901,10
+stale-250ms,Double DQN trained with 100 ms reports,Earliest finish,50,success_pct,6.689061386806591,6.372493927501677,6.992527296278916,10
+stale-250ms,Double DQN trained with 100 ms reports,Earliest finish + triage,50,success_pct,6.688296716896235,6.424409923047966,6.928273123058058,10
+stale-250ms,Double DQN trained with 100 ms reports,Least loaded,50,success_pct,35.02189428707742,34.77951395059405,35.23204127109623,10
+stale-500ms,Double DQN (ours),Deadline best-fit,50,success_pct,5.184471273334997,4.889320626844921,5.5440438355231505,10
+stale-500ms,Double DQN (ours),Double DQN trained with 100 ms reports,50,success_pct,-4.3594366462389695,-4.538936378152808,-4.138519837524206,10
+stale-500ms,Double DQN (ours),Earliest finish,50,success_pct,5.146660368427068,4.9037253950965,5.389198279356699,10
+stale-500ms,Double DQN (ours),Earliest finish + triage,50,success_pct,5.062650554885006,4.794830647775115,5.306808375983232,10
+stale-500ms,Double DQN (ours),Least loaded,50,success_pct,28.384119915935525,27.865140415646255,28.85525799408425,10
+stale-500ms,Double DQN trained with 100 ms reports,Deadline best-fit,50,success_pct,9.543907919573966,9.250942817055032,9.880445530619319,10
+stale-500ms,Double DQN trained with 100 ms reports,Double DQN (ours),50,success_pct,4.3594366462389695,4.138519837524206,4.538936378152808,10
+stale-500ms,Double DQN trained with 100 ms reports,Earliest finish,50,success_pct,9.506097014666036,9.183279156082918,9.82958304865823,10
+stale-500ms,Double DQN trained with 100 ms reports,Earliest finish + triage,50,success_pct,9.422087201123976,9.063011461760432,9.747497485999485,10
+stale-500ms,Double DQN trained with 100 ms reports,Least loaded,50,success_pct,32.7435565621745,32.225313129830525,33.20412734502991,10
+stale-50ms,Double DQN (ours),Deadline best-fit,50,success_pct,7.392920799264078,7.13475862686072,7.714718604049089,10
+stale-50ms,Double DQN (ours),Double DQN trained with 100 ms reports,50,success_pct,-0.741117097991318,-0.8338749224434678,-0.6460013573632446,10
+stale-50ms,Double DQN (ours),Earliest finish,50,success_pct,6.3556383430476755,6.193962796229162,6.5072733171831585,10
+stale-50ms,Double DQN (ours),Earliest finish + triage,50,success_pct,6.5070231651804376,6.275586807389177,6.7401145069939865,10
+stale-50ms,Double DQN (ours),Least loaded,50,success_pct,32.362176652424104,31.953063002776908,32.724572974831915,10
+stale-50ms,Double DQN trained with 100 ms reports,Deadline best-fit,50,success_pct,8.134037897255396,7.862422508401754,8.442481600782525,10
+stale-50ms,Double DQN trained with 100 ms reports,Double DQN (ours),50,success_pct,0.741117097991318,0.6460013573632446,0.833874922443468,10
+stale-50ms,Double DQN trained with 100 ms reports,Earliest finish,50,success_pct,7.096755441038994,6.953693320457115,7.22785365725349,10
+stale-50ms,Double DQN trained with 100 ms reports,Earliest finish + triage,50,success_pct,7.248140263171756,6.980139859832617,7.50764787808378,10
+stale-50ms,Double DQN trained with 100 ms reports,Least loaded,50,success_pct,33.10329375041542,32.712393117604776,33.44267288538063,10

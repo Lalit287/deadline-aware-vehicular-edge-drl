@@ -1,0 +1,14 @@
+{
+  "agent": "ddqn",
+  "flat": false,
+  "seed": 1,
+  "checkpoint_episode": 72,
+  "validation_success_pct": 72.42649478321745,
+  "optimizer_updates": 65259,
+  "learning_rate": 0.0001,
+  "gamma": 0.9,
+  "servers": 20,
+  "dims": 19,
+  "deadline_unit_s": 0.001,
+  "megabits_per_size_unit": 1.0
+}
